@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Voloshbeats — Content Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+<header class="admin-header">
+  <a href="index.html" class="logo">VOLOSH<span>BEATS</span></a>
+  <span class="admin-header-label">Content Manager</span>
+  <span class="admin-status" id="connStatus" hidden></span>
+</header>
+
+<main class="admin-main">
+
+  <section id="connectScreen" class="connect-screen">
+    <p class="eyebrow">НАСТРОЙКА</p>
+    <h1>Подключи папку проекта</h1>
+    <p class="section-sub">
+      Выбери папку <strong>«my beats»</strong> — ту самую, где лежит <code>index.html</code>.
+      Изменения будут сохраняться прямо в файлы сайта (<code>data/*.json</code>, <code>audio/beats/</code>, <code>images/covers/</code>) —
+      без сервера и без ручного редактирования кода.
+    </p>
+    <button class="btn btn-primary" id="connectBtn">Выбрать папку проекта</button>
+    <button class="btn btn-ghost" id="reconnectBtn" hidden>Восстановить доступ к папке</button>
+    <p class="admin-error" id="connectError" hidden></p>
+    <p class="admin-note" id="unsupportedNote" hidden>
+      Такой способ работы с файлами поддерживают только Chrome и Edge на компьютере.
+      В твоём браузере это не сработает — открой сайт в Chrome/Edge, либо редактируй
+      <code>data/*.json</code> вручную по инструкции в <a href="CONTENT.md">CONTENT.md</a>.
+    </p>
+  </section>
+
+  <section id="managerScreen" class="manager-screen" hidden>
+    <div class="admin-tabs" role="tablist">
+      <button class="admin-tab is-active" data-tab="beats" role="tab" aria-selected="true">Биты</button>
+      <button class="admin-tab" data-tab="samples" role="tab" aria-selected="false">Сэмплы</button>
+      <button class="admin-tab" data-tab="site" role="tab" aria-selected="false">Настройки сайта</button>
+    </div>
+
+    <div class="admin-panel" id="beatsPanel">
+      <div class="beat-grid" id="adminBeatGrid"></div>
+    </div>
+
+    <div class="admin-panel" id="samplesPanel" hidden>
+      <div class="beat-grid" id="adminSampleGrid"></div>
+    </div>
+
+    <div class="admin-panel" id="sitePanel" hidden>
+      <form id="siteForm" class="admin-form admin-site-form">
+
+        <p class="admin-form-section">Бренд</p>
+        <div class="admin-field-row">
+          <label class="admin-field"><span>Название, часть 1</span><input type="text" id="sBrandPart1"></label>
+          <label class="admin-field"><span>Часть 2 (цветная)</span><input type="text" id="sBrandPart2"></label>
+        </div>
+
+        <p class="admin-form-section">Поиск / вкладка браузера</p>
+        <label class="admin-field"><span>Заголовок страницы</span><input type="text" id="sMetaTitle"></label>
+        <label class="admin-field"><span>Описание для поисковиков</span><input type="text" id="sMetaDesc"></label>
+
+        <p class="admin-form-section">Главный экран</p>
+        <label class="admin-field"><span>Надпись над заголовком</span><input type="text" id="sHeroEyebrow"></label>
+        <div class="admin-field-row">
+          <label class="admin-field"><span>Заголовок, строка 1</span><input type="text" id="sHeroLine1"></label>
+          <label class="admin-field"><span>Заголовок, строка 2</span><input type="text" id="sHeroLine2"></label>
+        </div>
+        <label class="admin-field"><span>Подзаголовок</span><textarea id="sHeroSub" rows="2"></textarea></label>
+        <div class="admin-field-row">
+          <label class="admin-field"><span>Кнопка 1</span><input type="text" id="sHeroCta1"></label>
+          <label class="admin-field"><span>Кнопка 2</span><input type="text" id="sHeroCta2"></label>
+        </div>
+
+        <p class="admin-form-section">О себе</p>
+        <label class="admin-field"><span>Заголовок</span><input type="text" id="sAboutTitle"></label>
+        <label class="admin-field"><span>Текст, абзац 1</span><textarea id="sAboutBio1" rows="3"></textarea></label>
+        <label class="admin-field"><span>Текст, абзац 2</span><textarea id="sAboutBio2" rows="2"></textarea></label>
+        <div class="admin-field-row admin-field-row-3">
+          <label class="admin-field"><span>Цифра 1</span><input type="text" id="sStat1Num"></label>
+          <label class="admin-field"><span>Подпись 1</span><input type="text" id="sStat1Label"></label>
+        </div>
+        <div class="admin-field-row admin-field-row-3">
+          <label class="admin-field"><span>Цифра 2</span><input type="text" id="sStat2Num"></label>
+          <label class="admin-field"><span>Подпись 2</span><input type="text" id="sStat2Label"></label>
+        </div>
+        <div class="admin-field-row admin-field-row-3">
+          <label class="admin-field"><span>Цифра 3</span><input type="text" id="sStat3Num"></label>
+          <label class="admin-field"><span>Подпись 3</span><input type="text" id="sStat3Label"></label>
+        </div>
+
+        <p class="admin-form-section">Лицензирование</p>
+        <label class="admin-field"><span>Заголовок раздела</span><input type="text" id="sLicTitle"></label>
+        <label class="admin-field"><span>Подзаголовок раздела</span><textarea id="sLicSub" rows="2"></textarea></label>
+
+        <div class="admin-tier-block">
+          <p class="admin-tier-block-title">Тариф 1</p>
+          <div class="admin-field-row">
+            <label class="admin-field"><span>Название</span><input type="text" id="sTier0Label"></label>
+            <label class="admin-field"><span>Цена, $</span><input type="number" step="0.01" id="sTier0Price"></label>
+          </div>
+          <label class="admin-field"><span>Что входит (по строке на пункт)</span><textarea id="sTier0Features" rows="4"></textarea></label>
+        </div>
+        <div class="admin-tier-block">
+          <p class="admin-tier-block-title">Тариф 2</p>
+          <div class="admin-field-row">
+            <label class="admin-field"><span>Название</span><input type="text" id="sTier1Label"></label>
+            <label class="admin-field"><span>Цена, $</span><input type="number" step="0.01" id="sTier1Price"></label>
+          </div>
+          <label class="admin-field"><span>Что входит (по строке на пункт)</span><textarea id="sTier1Features" rows="4"></textarea></label>
+        </div>
+        <div class="admin-tier-block">
+          <p class="admin-tier-block-title">Тариф 3</p>
+          <div class="admin-field-row">
+            <label class="admin-field"><span>Название</span><input type="text" id="sTier2Label"></label>
+            <label class="admin-field"><span>Цена, $</span><input type="number" step="0.01" id="sTier2Price"></label>
+          </div>
+          <label class="admin-field"><span>Что входит (по строке на пункт)</span><textarea id="sTier2Features" rows="4"></textarea></label>
+        </div>
+        <label class="admin-field"><span>Какой тариф отметить как «Популярный»</span>
+          <select id="sFeaturedTier">
+            <option value="0">Тариф 1</option>
+            <option value="1" selected>Тариф 2</option>
+            <option value="2">Тариф 3</option>
+          </select>
+        </label>
+
+        <p class="admin-form-section">Контакты</p>
+        <label class="admin-field"><span>Заголовок раздела</span><input type="text" id="sContactTitle"></label>
+        <label class="admin-field"><span>Подзаголовок раздела</span><textarea id="sContactSub" rows="2"></textarea></label>
+        <label class="admin-field"><span>Почта</span><input type="email" id="sContactEmail"></label>
+        <div class="admin-field-row admin-field-row-3">
+          <label class="admin-field"><span>Instagram (ссылка)</span><input type="text" id="sInstagram"></label>
+          <label class="admin-field"><span>YouTube (ссылка)</span><input type="text" id="sYoutube"></label>
+          <label class="admin-field"><span>SoundCloud (ссылка)</span><input type="text" id="sSoundcloud"></label>
+        </div>
+        <p class="admin-field-hint-static">Оставь поле пустым, чтобы иконка соцсети пропала с сайта.</p>
+
+        <p class="admin-form-section">Подвал сайта</p>
+        <label class="admin-field"><span>Текст под копирайтом</span><input type="text" id="sFooterNote"></label>
+
+        <div class="admin-form-actions">
+          <button type="submit" class="btn btn-primary btn-block">Сохранить настройки сайта</button>
+        </div>
+        <p class="admin-error" id="siteFormError" hidden></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<div class="modal" id="itemModal" hidden>
+  <div class="modal-card admin-form-card">
+    <button class="icon-btn modal-close" id="itemModalClose" aria-label="Close">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <p class="eyebrow" id="itemModalEyebrow">НОВЫЙ БИТ</p>
+    <h3 id="itemModalTitle">Добавить бит</h3>
+
+    <form id="itemForm" class="admin-form">
+      <label class="admin-field">
+        <span>Название</span>
+        <input type="text" id="fTitle" required placeholder="Night Drive">
+      </label>
+
+      <div class="admin-field-row" id="beatOnlyFields">
+        <label class="admin-field">
+          <span>Жанр</span>
+          <select id="fGenre"></select>
+        </label>
+        <button type="button" class="btn btn-ghost admin-add-genre-btn" id="addGenreBtn">+ Новый жанр</button>
+      </div>
+      <label class="admin-field" id="newGenreField" hidden>
+        <span>Название нового жанра</span>
+        <input type="text" id="fNewGenre" placeholder="Phonk">
+      </label>
+
+      <div class="admin-field-row" id="beatOnlyFields2">
+        <label class="admin-field">
+          <span>BPM</span>
+          <input type="number" id="fBpm" placeholder="140">
+        </label>
+        <label class="admin-field">
+          <span>Тональность</span>
+          <input type="text" id="fKey" placeholder="C Min">
+        </label>
+      </div>
+
+      <label class="admin-field" id="sampleTagField" hidden>
+        <span>Тип пака</span>
+        <input type="text" id="fTag" placeholder="Drum Kit">
+      </label>
+      <label class="admin-field" id="sampleFilesField" hidden>
+        <span>Что внутри</span>
+        <input type="text" id="fFiles" placeholder="45 one-shots">
+      </label>
+
+      <label class="admin-field">
+        <span>Цена, $</span>
+        <input type="number" id="fPrice" step="0.01" required placeholder="29.99">
+      </label>
+
+      <label class="admin-field">
+        <span>Обложка (необязательно)</span>
+        <input type="file" id="fCover" accept="image/*">
+        <span class="admin-field-hint" id="fCoverHint"></span>
+      </label>
+
+      <label class="admin-field" id="audioField">
+        <span>Аудио-превью (необязательно — без файла играет авто-сгенерированное превью)</span>
+        <input type="file" id="fAudio" accept="audio/*">
+        <span class="admin-field-hint" id="fAudioHint"></span>
+      </label>
+
+      <div class="admin-form-actions">
+        <button type="submit" class="btn btn-primary btn-block">Сохранить</button>
+      </div>
+      <p class="admin-error" id="formError" hidden></p>
+    </form>
+  </div>
+</div>
+
+<div class="admin-toast" id="toast" hidden></div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

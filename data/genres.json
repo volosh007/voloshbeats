@@ -1,0 +1,7 @@
+[
+  { "key": "trap",     "label": "Trap" },
+  { "key": "drill",    "label": "Drill" },
+  { "key": "boom-bap", "label": "Boom Bap" },
+  { "key": "rnb",      "label": "R&B" },
+  { "key": "lofi",     "label": "Lo-Fi" }
+]

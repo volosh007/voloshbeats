@@ -1,0 +1,123 @@
+[
+  {
+    "id": "night-drive",
+    "title": "Night Drive",
+    "genre": "trap",
+    "bpm": 140,
+    "key": "C Min",
+    "price": 29.99,
+    "hue": 28,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "concrete-bloom",
+    "title": "Concrete Bloom",
+    "genre": "drill",
+    "bpm": 142,
+    "key": "F Min",
+    "price": 34.99,
+    "hue": 340,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "rewind",
+    "title": "Rewind",
+    "genre": "boom-bap",
+    "bpm": 92,
+    "key": "G Maj",
+    "price": 24.99,
+    "hue": 40,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "velvet-static",
+    "title": "Velvet Static",
+    "genre": "rnb",
+    "bpm": 78,
+    "key": "Bb Min",
+    "price": 27.99,
+    "hue": 265,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "slow-burn",
+    "title": "Slow Burn",
+    "genre": "lofi",
+    "bpm": 82,
+    "key": "D Min",
+    "price": 19.99,
+    "hue": 190,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "blackout",
+    "title": "Blackout",
+    "genre": "trap",
+    "bpm": 150,
+    "key": "A Min",
+    "price": 32.99,
+    "hue": 15,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "corner-store",
+    "title": "Corner Store",
+    "genre": "boom-bap",
+    "bpm": 88,
+    "key": "Eb Min",
+    "price": 22.99,
+    "hue": 55,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "after-hours",
+    "title": "After Hours",
+    "genre": "rnb",
+    "bpm": 70,
+    "key": "F Min",
+    "price": 29.99,
+    "hue": 280,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "no-static",
+    "title": "No Static",
+    "genre": "drill",
+    "bpm": 138,
+    "key": "G Min",
+    "price": 34.99,
+    "hue": 350,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "tape-loop",
+    "title": "Tape Loop",
+    "genre": "lofi",
+    "bpm": 85,
+    "key": "C Maj",
+    "price": 19.99,
+    "hue": 200,
+    "cover": "",
+    "audio": ""
+  },
+  {
+    "id": "item",
+    "title": "ооо",
+    "price": 85,
+    "cover": "images/covers/item.png",
+    "hue": 251,
+    "genre": "trap",
+    "bpm": 0,
+    "key": "—",
+    "audio": "audio/beats/item.mp3"
+  }
+]
