@@ -119,5 +119,16 @@
     "bpm": 0,
     "key": "—",
     "audio": "audio/beats/item.mp3"
+  },
+  {
+    "id": "yyy",
+    "title": "yyy",
+    "price": 66,
+    "cover": "",
+    "hue": 273,
+    "genre": "trap",
+    "bpm": 0,
+    "key": "—",
+    "audio": "audio/beats/yyy.mp3"
   }
 ]
