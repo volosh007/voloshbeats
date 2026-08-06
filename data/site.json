@@ -16,7 +16,7 @@
   "about": {
     "title": "Voloshbeats",
     "bio1": "Voloshbeats crafts dark, melodic instrumentals for artists who want their voice to hit as hard as the low end. Every beat is arranged, mixed and mastered in-house before it reaches the store — no loops, no shortcuts.",
-    "bio2": "Send a topline over any beat before you buy. If it fits, it's yours; if it doesn't, we build the next one together.",
+    "bio2": "Send a topline over any beat before you buy. If it fits, it’s yours; if it doesn’t, we build the next one together.",
     "stats": [
       { "num": "250+", "label": "Beats Produced" },
       { "num": "6", "label": "Genres" },
@@ -32,14 +32,14 @@
         "label": "MP3 Lease",
         "price": 29.99,
         "featured": false,
-        "features": ["Untagged MP3 file", "Up to 10,000 streams", "Non-exclusive rights", "Credit \"Prod. Voloshbeats\" required"]
+        "features": ["Untagged MP3 file", "Up to 10,000 streams", "Non-exclusive rights", "Credit “Prod. Voloshbeats” required"]
       },
       {
         "key": "wav",
         "label": "WAV + Trackout",
         "price": 79.99,
         "featured": true,
-        "features": ["WAV file + individual stems", "Up to 100,000 streams", "Non-exclusive rights", "Credit \"Prod. Voloshbeats\" required"]
+        "features": ["WAV file + individual stems", "Up to 100,000 streams", "Non-exclusive rights", "Credit “Prod. Voloshbeats” required"]
       },
       {
         "key": "exclusive",
@@ -51,7 +51,7 @@
     ]
   },
   "contact": {
-    "title": "Let's Make Something",
+    "title": "Let’s Make Something",
     "subtitle": "Custom beat, exclusive deal, or just want to talk about the next record — reach out.",
     "email": "pesvol34@gmail.com",
     "instagram": "#",

@@ -301,8 +301,18 @@
   const formError = $("#formError");
   const newGenreField = $("#newGenreField");
 
+  let formDirty = false;
+  itemForm.addEventListener("input", () => { formDirty = true; });
+  $("#siteForm").addEventListener("input", () => { formDirty = true; });
+  window.addEventListener("beforeunload", (e) => {
+    if (!formDirty) return;
+    e.preventDefault();
+    e.returnValue = "";
+  });
+
   function openForm(type, item) {
     editing = { type, id: item ? item.id : null };
+    formDirty = false;
     itemForm.reset();
     formError.hidden = true;
     newGenreField.hidden = true;
@@ -447,7 +457,7 @@
       }
     }
 
-    const base = { id, title, price, cover: coverPath, hue: existing ? existing.hue : hashHue(id) };
+    const base = { id, title, price, cover: coverPath, hue: existing ? existing.hue : hashHue(id), addedAt: existing ? existing.addedAt : new Date().toISOString() };
     const item = isBeat
       ? { ...base, genre: genreKey, bpm: parseInt($("#fBpm").value, 10) || 0, key: $("#fKey").value.trim() || "—", audio: audioPath }
       : { ...base, tag: $("#fTag").value.trim() || "Sample Pack", files: $("#fFiles").value.trim() || "—" };
@@ -468,6 +478,7 @@
     }
 
     renderGrids();
+    formDirty = false;
     toast(existing ? "Изменения сохранены" : "Добавлено на сайт");
   }
 
@@ -568,6 +579,7 @@
         footer: { note: $("#sFooterNote").value.trim() },
       };
       await writeJSON(dataDir, "site.json", site);
+      formDirty = false;
       toast("Настройки сайта сохранены");
     } catch (err) {
       errorEl.textContent = "Не получилось сохранить: " + err.message;

@@ -8,7 +8,8 @@
     "price": 29.99,
     "hue": 28,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-06-01T10:00:00.000Z"
   },
   {
     "id": "concrete-bloom",
@@ -19,7 +20,8 @@
     "price": 34.99,
     "hue": 340,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-06-05T10:00:00.000Z"
   },
   {
     "id": "rewind",
@@ -30,7 +32,8 @@
     "price": 24.99,
     "hue": 40,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-06-10T10:00:00.000Z"
   },
   {
     "id": "velvet-static",
@@ -41,7 +44,8 @@
     "price": 27.99,
     "hue": 265,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-06-15T10:00:00.000Z"
   },
   {
     "id": "slow-burn",
@@ -52,7 +56,8 @@
     "price": 19.99,
     "hue": 190,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-06-20T10:00:00.000Z"
   },
   {
     "id": "blackout",
@@ -63,7 +68,8 @@
     "price": 32.99,
     "hue": 15,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-06-25T10:00:00.000Z"
   },
   {
     "id": "corner-store",
@@ -74,7 +80,8 @@
     "price": 22.99,
     "hue": 55,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-07-01T10:00:00.000Z"
   },
   {
     "id": "after-hours",
@@ -85,7 +92,8 @@
     "price": 29.99,
     "hue": 280,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-07-05T10:00:00.000Z"
   },
   {
     "id": "no-static",
@@ -96,7 +104,8 @@
     "price": 34.99,
     "hue": 350,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-07-10T10:00:00.000Z"
   },
   {
     "id": "tape-loop",
@@ -107,7 +116,8 @@
     "price": 19.99,
     "hue": 200,
     "cover": "",
-    "audio": ""
+    "audio": "",
+    "addedAt": "2026-07-15T10:00:00.000Z"
   },
   {
     "id": "item",
@@ -118,7 +128,8 @@
     "genre": "trap",
     "bpm": 0,
     "key": "—",
-    "audio": "audio/beats/item.mp3"
+    "audio": "audio/beats/item.mp3",
+    "addedAt": "2026-08-05T22:52:00.000Z"
   },
   {
     "id": "yyy",
@@ -129,6 +140,7 @@
     "genre": "trap",
     "bpm": 0,
     "key": "—",
-    "audio": "audio/beats/yyy.mp3"
+    "audio": "audio/beats/yyy.mp3",
+    "addedAt": "2026-08-05T23:05:00.000Z"
   }
 ]

@@ -59,7 +59,7 @@
   cursor: pointer;
   font-weight: 500;
   font-size: 0.92rem;
-  transition: all .2s var(--ease);
+  transition: color .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease);
 }
 .admin-tab:hover { color: var(--paper); border-color: var(--paper); }
 .admin-tab.is-active { background: var(--paper); color: var(--ink); border-color: var(--paper); }

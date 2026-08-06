@@ -1,8 +1,8 @@
 [
-  { "id": "midnight-drums",   "title": "Midnight Drums",     "tag": "Drum Kit",    "files": "45 one-shots", "price": 14.99, "hue": 20,  "cover": "" },
-  { "id": "tape-loops-vol1",  "title": "Tape Loops Vol. 1",  "tag": "Loop Pack",   "files": "20 loops",     "price": 19.99, "hue": 200, "cover": "" },
-  { "id": "analog-textures",  "title": "Analog Textures",    "tag": "FX & Foley",  "files": "30 one-shots", "price": 12.99, "hue": 45,  "cover": "" },
-  { "id": "vocal-chops-dusk", "title": "Vocal Chops — Dusk", "tag": "Vocal Chops", "files": "25 chops",     "price": 17.99, "hue": 270, "cover": "" },
-  { "id": "808-collection",   "title": "808 Collection",     "tag": "Bass / 808",  "files": "35 one-shots", "price": 14.99, "hue": 10,  "cover": "" },
-  { "id": "boom-bap-breaks",  "title": "Boom Bap Breaks",    "tag": "Drum Loops",  "files": "15 loops",     "price": 16.99, "hue": 42,  "cover": "" }
+  { "id": "midnight-drums",   "title": "Midnight Drums",     "tag": "Drum Kit",    "files": "45 one-shots", "price": 14.99, "hue": 20,  "cover": "", "addedAt": "2026-06-01T10:00:00.000Z" },
+  { "id": "tape-loops-vol1",  "title": "Tape Loops Vol. 1",  "tag": "Loop Pack",   "files": "20 loops",     "price": 19.99, "hue": 200, "cover": "", "addedAt": "2026-06-10T10:00:00.000Z" },
+  { "id": "analog-textures",  "title": "Analog Textures",    "tag": "FX & Foley",  "files": "30 one-shots", "price": 12.99, "hue": 45,  "cover": "", "addedAt": "2026-06-20T10:00:00.000Z" },
+  { "id": "vocal-chops-dusk", "title": "Vocal Chops — Dusk", "tag": "Vocal Chops", "files": "25 chops",     "price": 17.99, "hue": 270, "cover": "", "addedAt": "2026-07-01T10:00:00.000Z" },
+  { "id": "808-collection",   "title": "808 Collection",     "tag": "Bass / 808",  "files": "35 one-shots", "price": 14.99, "hue": 10,  "cover": "", "addedAt": "2026-07-10T10:00:00.000Z" },
+  { "id": "boom-bap-breaks",  "title": "Boom Bap Breaks",    "tag": "Drum Loops",  "files": "15 loops",     "price": 16.99, "hue": 42,  "cover": "", "addedAt": "2026-07-15T10:00:00.000Z" }
 ]
